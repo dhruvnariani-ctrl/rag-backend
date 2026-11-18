@@ -7,3 +7,4 @@ python-dotenv
 openai
 cohere
 httpx>=0.27,<1
+sentence-transformers
