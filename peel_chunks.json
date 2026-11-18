@@ -1,0 +1,1678 @@
+[
+  {
+    "point_id": "4909e7a0-8fd2-5cf2-8678-564775824790",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0001",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0001",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_000\nRow: table_000_row_000\nColumn 0 (Rules for operating person :-): Rules for operating person :-",
+    "text_sha256": "67005d9a23dcdbafb8c9414ebdc9dde574dd5454d3fc81fc310997a39cc4e2c0",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_000_row_000_cell_00"
+      ],
+      "source": {
+        "table_id": "table_000",
+        "row_id": "table_000_row_000",
+        "cell_ids": [
+          "table_000_row_000_cell_00"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_000\nRow: table_000_row_000\nColumn 0 (Rules for operating person :-): Rules for operating person :-",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0001",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "040dd2ac-a5ce-5aea-a14c-9c8bde945918",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0002",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0002",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_000\nRow: table_000_row_001\nColumn 0 (Rules for operating person :-): Never use a machine if you are not trained or not familiar with it. Never remove shield or machine guard. Wear proper PPE as per requirement. Check the safety device on a regular, Perodic basis to confirm that they are operating correctly manners. Keep hand and body clear when operating machine, Always maintain a safe distance from testing area. Never try to climb or extent your hand over safety device, Equipment and Guards.",
+    "text_sha256": "f99e18877a6cf595067bf0510e6ce7e1bf113b56c4f39fb25d28546c52428382",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_000_row_001_cell_00"
+      ],
+      "source": {
+        "table_id": "table_000",
+        "row_id": "table_000_row_001",
+        "cell_ids": [
+          "table_000_row_001_cell_00"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_000\nRow: table_000_row_001\nColumn 0 (Rules for operating person :-): Never use a machine if you are not trained or not familiar with it. Never remove shield or machine guard. Wear proper PPE as per requirement. Check the safety device on a regular, Perodic basis to confirm that they are operating correctly manners. Keep hand and body clear when operating machine, Always maintain a safe distance from testing area. Never try to climb or extent your hand over safety device, Equipment and Guards.",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0002",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "b5b5e1f2-30a6-587e-8cfe-5c457a5cc4d8",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0003",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0003",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_001\nRow: table_001_row_000\nColumn 0 (Work Instructinon( Steps )): Work Instructinon( Steps )\nColumn 1 (Pictures): Pictures\nColumn 2 (Check Points): Check Points",
+    "text_sha256": "1b8a1649e2e73fee58f4955218faa7ab7d49e30dcb5baf78448a04ae182023bb",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_001_row_000_cell_00",
+        "table_001_row_000_cell_01",
+        "table_001_row_000_cell_02"
+      ],
+      "source": {
+        "table_id": "table_001",
+        "row_id": "table_001_row_000",
+        "cell_ids": [
+          "table_001_row_000_cell_00",
+          "table_001_row_000_cell_01",
+          "table_001_row_000_cell_02"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_001\nRow: table_001_row_000\nColumn 0 (Work Instructinon( Steps )): Work Instructinon( Steps )\nColumn 1 (Pictures): Pictures\nColumn 2 (Check Points): Check Points",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0003",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "0b1fe93e-50de-5efd-906e-6e1cbc89f865",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0004",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0004",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_001\nRow: table_001_row_001\nColumn 0 (Work Instructinon( Steps )): Peel Test Process:- Sample preparation:- Do laminate the sample with EVA or Backsheet.According to IEC 61730 test standard sample, cut width strip of 10mm and length of 100mm.After sample prepared, place the sample on testing table and fix with clamp properly.\n\nShape text preserved from the DOCX: Clamp.",
+    "text_sha256": "14d2ef5915a1131210bc015ba3ce780f2a5a5df2c956a877fab7927b614a4168",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_001_row_001_cell_00"
+      ],
+      "source": {
+        "table_id": "table_001",
+        "row_id": "table_001_row_001",
+        "cell_ids": [
+          "table_001_row_001_cell_00"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "shape_text_preservation": {
+          "added": [
+            "Shape text preserved from the DOCX: Clamp."
+          ],
+          "semantic_image_step_mapping_verified": false
+        },
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [
+      {
+        "asset_id": "peel:asset:image3",
+        "image_id": "image3",
+        "relative_path": "assets/peel/image3.png",
+        "structural_anchor_verified": true,
+        "semantic_role_verified": false,
+        "association_type": "structural_anchor",
+        "original_ooxml": {
+          "object_id": "obj1",
+          "media_file": "image3.png",
+          "owner_cell": "t1.r1c1",
+          "tree_path": "tree[14].rows[1][1].content[0]",
+          "geometry": {
+            "object_id": "obj1",
+            "owner": "t1.r1c1",
+            "kind": "picture",
+            "media_file": "media/image3.png",
+            "x_offset_emu": -18951,
+            "x_reference": "column",
+            "y_offset_emu": 57150,
+            "y_reference": "paragraph",
+            "width_emu": 2117090,
+            "height_emu": 2011045
+          },
+          "geometry_source": "t3_ooxml/result.json",
+          "geometry_verified": true
+        }
+      },
+      {
+        "asset_id": "peel:asset:image9",
+        "image_id": "image9",
+        "relative_path": "assets/peel/image9.png",
+        "structural_anchor_verified": true,
+        "semantic_role_verified": false,
+        "association_type": "structural_anchor",
+        "original_ooxml": {
+          "object_id": "obj2",
+          "media_file": "image9.png",
+          "owner_cell": "t1.r1c1",
+          "tree_path": "tree[14].rows[1][1].content[0]",
+          "geometry": {
+            "object_id": "obj2",
+            "owner": "t1.r1c1",
+            "kind": "picture",
+            "media_file": "media/image9.png",
+            "x_offset_emu": 2115820,
+            "x_reference": "column",
+            "y_offset_emu": 57150,
+            "y_reference": "paragraph",
+            "width_emu": 1985010,
+            "height_emu": 2012315
+          },
+          "geometry_source": "t3_ooxml/result.json",
+          "geometry_verified": true
+        }
+      },
+      {
+        "asset_id": "peel:asset:image6",
+        "image_id": "image6",
+        "relative_path": "assets/peel/image6.png",
+        "structural_anchor_verified": true,
+        "semantic_role_verified": false,
+        "association_type": "structural_anchor",
+        "original_ooxml": {
+          "object_id": "obj3",
+          "media_file": "image6.png",
+          "owner_cell": "t1.r1c1",
+          "tree_path": "tree[14].rows[1][1].content[11]",
+          "geometry": {
+            "object_id": "obj3",
+            "owner": "t1.r1c1",
+            "kind": "picture",
+            "media_file": "media/image6.png",
+            "x_offset_emu": -18951,
+            "x_reference": "column",
+            "y_offset_emu": 93980,
+            "y_reference": "paragraph",
+            "width_emu": 4122127,
+            "height_emu": 1970405
+          },
+          "geometry_source": "t3_ooxml/result.json",
+          "geometry_verified": true
+        }
+      },
+      {
+        "asset_id": "peel:asset:image4",
+        "image_id": "image4",
+        "relative_path": "assets/peel/image4.png",
+        "structural_anchor_verified": true,
+        "semantic_role_verified": false,
+        "association_type": "structural_anchor",
+        "original_ooxml": {
+          "object_id": "obj7",
+          "media_file": "image4.png",
+          "owner_cell": "t1.r1c2",
+          "tree_path": "tree[14].rows[1][2].content[2]",
+          "geometry": {
+            "object_id": "obj7",
+            "owner": "t1.r1c2",
+            "kind": "picture",
+            "media_file": "media/image4.png",
+            "x_offset_emu": -17144,
+            "x_reference": "column",
+            "y_offset_emu": 29209,
+            "y_reference": "paragraph",
+            "width_emu": 1897481,
+            "height_emu": 3702154
+          },
+          "geometry_source": "t3_ooxml/result.json",
+          "geometry_verified": true
+        }
+      }
+    ],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_001\nRow: table_001_row_001\nColumn 0 (Work Instructinon( Steps )): Peel Test Process:- Sample preparation:- Do laminate the sample with EVA or Backsheet.According to IEC 61730 test standard sample, cut width strip of 10mm and length of 100mm.After sample prepared, place the sample on testing table and fix with clamp properly.\n\nShape text preserved from the DOCX: Clamp.\n\nImage OCR text associated with this procedure:\nCemented joint width under investigation\nCemented joint\nRelease sheet\nEncapsulant\n8\n6\n8\n2\n1\n10\nIEC\n2\nleft\nTop right\nLeft top\nRight top\nLeft middle\nRight middle\nLeft bottom\nRight bottom\nBottom left\nBottom right\nTop",
+    "image_ocr_links": [
+      {
+        "image_id": "image3",
+        "image_file": "image3.png",
+        "ocr_text": "Cemented joint width under investigation\nCemented joint\nRelease sheet\nEncapsulant\n8\n6\n8\n2\n1\n10\nIEC\n2",
+        "ocr_region_count": 12,
+        "ocr_status": "text_detected"
+      },
+      {
+        "image_id": "image4",
+        "image_file": "image4.png",
+        "ocr_text": "left\nTop right\nLeft top\nRight top\nLeft middle\nRight middle\nLeft bottom\nRight bottom\nBottom left\nBottom right\nTop",
+        "ocr_region_count": 11,
+        "ocr_status": "text_detected"
+      }
+    ],
+    "image_ocr_text": "Cemented joint width under investigation\nCemented joint\nRelease sheet\nEncapsulant\n8\n6\n8\n2\n1\n10\nIEC\n2\nleft\nTop right\nLeft top\nRight top\nLeft middle\nRight middle\nLeft bottom\nRight bottom\nBottom left\nBottom right\nTop",
+    "chunk_id": "peel:docx_peel_relationship_aware_0004",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "f5c28685-603f-5868-af89-4c0e4acd5514",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0005",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0005",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_002\nRow: table_002_row_000\nColumn 0 (Work Instructinon( Steps )): Work Instructinon( Steps )\nColumn 1 (Pictures): Pictures\nColumn 2 (Check Points): Check Points",
+    "text_sha256": "dda4052353369c6cd2247fee1a9928598ea091c4d72eb7149a62e0fa19c2fc9f",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_002_row_000_cell_00",
+        "table_002_row_000_cell_01",
+        "table_002_row_000_cell_02"
+      ],
+      "source": {
+        "table_id": "table_002",
+        "row_id": "table_002_row_000",
+        "cell_ids": [
+          "table_002_row_000_cell_00",
+          "table_002_row_000_cell_01",
+          "table_002_row_000_cell_02"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_002\nRow: table_002_row_000\nColumn 0 (Work Instructinon( Steps )): Work Instructinon( Steps )\nColumn 1 (Pictures): Pictures\nColumn 2 (Check Points): Check Points",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0005",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "f431dd13-fe00-503b-9a56-19701ba45e8e",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0006",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0006",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_002\nRow: table_002_row_001\nColumn 0 (Work Instructinon( Steps )): Machine Start-up:- After place the sampe on table, go to machine interface and do the main switch’ON’.Click on again ‘Peel Test’ of main screen.\n\nShape text preserved from the DOCX: Strip width - 10mm; Strip length - 100mm; Speed of test - 50mm/min ± 5 mm/min.",
+    "text_sha256": "696b5375292eb77ee67dbb9b4464bd6da6aef290ebe2898ed5aeb33fd0286007",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_002_row_001_cell_00"
+      ],
+      "source": {
+        "table_id": "table_002",
+        "row_id": "table_002_row_001",
+        "cell_ids": [
+          "table_002_row_001_cell_00"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "shape_text_preservation": {
+          "added": [
+            "Shape text preserved from the DOCX: Strip width - 10mm; Strip length - 100mm; Speed of test - 50mm/min ± 5 mm/min."
+          ],
+          "semantic_image_step_mapping_verified": false
+        },
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [
+      {
+        "asset_id": "peel:asset:image8",
+        "image_id": "image8",
+        "relative_path": "assets/peel/image8.png",
+        "structural_anchor_verified": true,
+        "semantic_role_verified": false,
+        "association_type": "structural_anchor",
+        "original_ooxml": {
+          "object_id": "obj8",
+          "media_file": "image8.png",
+          "owner_cell": "t2.r1c1",
+          "tree_path": "tree[16].rows[1][1].content[0]",
+          "geometry": {
+            "object_id": "obj8",
+            "owner": "t2.r1c1",
+            "kind": "picture",
+            "media_file": "media/image8.png",
+            "x_offset_emu": 71347,
+            "x_reference": "column",
+            "y_offset_emu": 35994,
+            "y_reference": "paragraph",
+            "width_emu": 4558118,
+            "height_emu": 2049766
+          },
+          "geometry_source": "t3_ooxml/result.json",
+          "geometry_verified": true
+        }
+      }
+    ],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_002\nRow: table_002_row_001\nColumn 0 (Work Instructinon( Steps )): Machine Start-up:- After place the sampe on table, go to machine interface and do the main switch’ON’.Click on again ‘Peel Test’ of main screen.\n\nShape text preserved from the DOCX: Strip width - 10mm; Strip length - 100mm; Speed of test - 50mm/min ± 5 mm/min.\n\nImage OCR text associated with this procedure:\nX-AXIS FWD\nXAXIS REV\nZ-AXIS UP\nZ-AXIS DN\nAXIS SPEED MANUAL\n1000\nPEFLTEST\nAPNSHEAR TESTE\nPEEL TEST\nLAP N SHEAR\nX-AXIS SET POSITION(mm)\n0.0\nX-AXIS SET POSITION(mm)\n0.0\nAXIS SPEED\n50\nAXIS SPEED\nACTUAL WEIGHT(N)\nACTUAL WEIGHT(N)\nCYCLE START\nCYCLE STOP\nGRAPH\nNEXT",
+    "image_ocr_links": [
+      {
+        "image_id": "image8",
+        "image_file": "image8.png",
+        "ocr_text": "X-AXIS FWD\nXAXIS REV\nZ-AXIS UP\nZ-AXIS DN\nAXIS SPEED MANUAL\n1000\nPEFLTEST\nAPNSHEAR TESTE\nPEEL TEST\nLAP N SHEAR\nX-AXIS SET POSITION(mm)\n0.0\nX-AXIS SET POSITION(mm)\n0.0\nAXIS SPEED\n50\nAXIS SPEED\nACTUAL WEIGHT(N)\nACTUAL WEIGHT(N)\nCYCLE START\nCYCLE STOP\nGRAPH\nNEXT",
+        "ocr_region_count": 23,
+        "ocr_status": "text_detected"
+      }
+    ],
+    "image_ocr_text": "X-AXIS FWD\nXAXIS REV\nZ-AXIS UP\nZ-AXIS DN\nAXIS SPEED MANUAL\n1000\nPEFLTEST\nAPNSHEAR TESTE\nPEEL TEST\nLAP N SHEAR\nX-AXIS SET POSITION(mm)\n0.0\nX-AXIS SET POSITION(mm)\n0.0\nAXIS SPEED\n50\nAXIS SPEED\nACTUAL WEIGHT(N)\nACTUAL WEIGHT(N)\nCYCLE START\nCYCLE STOP\nGRAPH\nNEXT",
+    "chunk_id": "peel:docx_peel_relationship_aware_0006",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "f243950b-4167-5ba3-838e-89c901ba335e",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0007",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0007",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_003\nRow: table_003_row_000\nColumn 0 (Work Instructinon( Steps )): Work Instructinon( Steps )\nColumn 1 (Pictures): Pictures\nColumn 2 (Check Points): Check Points",
+    "text_sha256": "3176411e2405c7fef4481918663ba75493d33ff9fe03e922f5116824b69465ef",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_003_row_000_cell_00",
+        "table_003_row_000_cell_01",
+        "table_003_row_000_cell_02"
+      ],
+      "source": {
+        "table_id": "table_003",
+        "row_id": "table_003_row_000",
+        "cell_ids": [
+          "table_003_row_000_cell_00",
+          "table_003_row_000_cell_01",
+          "table_003_row_000_cell_02"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_003\nRow: table_003_row_000\nColumn 0 (Work Instructinon( Steps )): Work Instructinon( Steps )\nColumn 1 (Pictures): Pictures\nColumn 2 (Check Points): Check Points",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0007",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "a8ea02d9-ff51-5b1e-a14b-7ebd1988b982",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0008",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0008",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_003\nRow: table_003_row_001\nColumn 0 (Work Instructinon( Steps )): Fill the required details like, Company name, Serial no.,Operator name etc.Click on manual operation and adjust the Z-axis, X-axis or Y-axis position of robot according to the test cut strip.Set the tensile speed as per standard (50 mm/min ± 5 mm/min). After all parameter set, click on start buttom.Move the grip of the tensile-testing machine until separation is complete. Record the force required to cause separation in ‘USB’.Pass Criteria:-Eva to Backsheet:- 40N/cm.Eva to glass:- 60N/cm\nColumn 2 (Check Points): Specification as per IEC standard:-",
+    "text_sha256": "fe6b81402bc01316a8ca23e27b19247b55fa265a1684233b26e762e4fb589724",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_003_row_001_cell_00",
+        "table_003_row_001_cell_02"
+      ],
+      "source": {
+        "table_id": "table_003",
+        "row_id": "table_003_row_001",
+        "cell_ids": [
+          "table_003_row_001_cell_00",
+          "table_003_row_001_cell_02"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [
+      {
+        "source_id": "obj_011",
+        "predicate": "anchored_in_cell",
+        "target_id": "table_003_row_001_cell_02",
+        "verified": true,
+        "basis": "OOXML ancestry"
+      }
+    ],
+    "image_assets": [
+      {
+        "asset_id": "peel:asset:image7",
+        "image_id": "image7",
+        "relative_path": "assets/peel/image7.png",
+        "structural_anchor_verified": true,
+        "semantic_role_verified": false,
+        "association_type": "structural_anchor",
+        "original_ooxml": {
+          "object_id": "obj9",
+          "media_file": "image7.png",
+          "owner_cell": "t3.r1c1",
+          "tree_path": "tree[18].rows[1][1].content[0]",
+          "geometry": {
+            "object_id": "obj9",
+            "owner": "t3.r1c1",
+            "kind": "picture",
+            "media_file": "media/image7.png",
+            "x_offset_emu": 342950,
+            "x_reference": "column",
+            "y_offset_emu": 114313,
+            "y_reference": "paragraph",
+            "width_emu": 3243158,
+            "height_emu": 3406680
+          },
+          "geometry_source": "t3_ooxml/result.json",
+          "geometry_verified": true
+        }
+      }
+    ],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_003\nRow: table_003_row_001\nColumn 0 (Work Instructinon( Steps )): Fill the required details like, Company name, Serial no.,Operator name etc.Click on manual operation and adjust the Z-axis, X-axis or Y-axis position of robot according to the test cut strip.Set the tensile speed as per standard (50 mm/min ± 5 mm/min). After all parameter set, click on start buttom.Move the grip of the tensile-testing machine until separation is complete. Record the force required to cause separation in ‘USB’.Pass Criteria:-Eva to Backsheet:- 40N/cm.Eva to glass:- 60N/cm\nColumn 2 (Check Points): Specification as per IEC standard:-\n\nImage OCR text associated with this procedure:\nXAXIS FWD\nXAXis REV\nAXIS SPEED MANUAL\n1000\nPEEL TEST\nX-AXIS SET POSITION(mm)\n0.8\nAXIS SPEED\n50\nACTUAL WEIGHT(N)\n9\nCYCLE START\nCYCLE STOP",
+    "image_ocr_links": [
+      {
+        "image_id": "image7",
+        "image_file": "image7.png",
+        "ocr_text": "XAXIS FWD\nXAXis REV\nAXIS SPEED MANUAL\n1000\nPEEL TEST\nX-AXIS SET POSITION(mm)\n0.8\nAXIS SPEED\n50\nACTUAL WEIGHT(N)\n9\nCYCLE START\nCYCLE STOP",
+        "ocr_region_count": 13,
+        "ocr_status": "text_detected"
+      }
+    ],
+    "image_ocr_text": "XAXIS FWD\nXAXis REV\nAXIS SPEED MANUAL\n1000\nPEEL TEST\nX-AXIS SET POSITION(mm)\n0.8\nAXIS SPEED\n50\nACTUAL WEIGHT(N)\n9\nCYCLE START\nCYCLE STOP",
+    "chunk_id": "peel:docx_peel_relationship_aware_0008",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "9da8ebc1-d5a5-516f-89a3-c6b7a96340aa",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0009",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0009",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_004\nRow: table_004_row_000\nColumn 0 (Work Instructinon( Steps )): Work Instructinon( Steps )\nColumn 1 (Pictures): Pictures\nColumn 2 (Check Points): Check Points",
+    "text_sha256": "d0334741e9ed1ff2ad61df6903d75d701fd4a53cd969addede189f2898f46079",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_004_row_000_cell_00",
+        "table_004_row_000_cell_01",
+        "table_004_row_000_cell_02"
+      ],
+      "source": {
+        "table_id": "table_004",
+        "row_id": "table_004_row_000",
+        "cell_ids": [
+          "table_004_row_000_cell_00",
+          "table_004_row_000_cell_01",
+          "table_004_row_000_cell_02"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_004\nRow: table_004_row_000\nColumn 0 (Work Instructinon( Steps )): Work Instructinon( Steps )\nColumn 1 (Pictures): Pictures\nColumn 2 (Check Points): Check Points",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0009",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "3c74925b-8f0b-5cb3-9626-ceb64ea8dc87",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0010",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0010",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_004\nRow: table_004_row_001\nColumn 0 (Work Instructinon( Steps )): Lap Shear Strength Test:- Sample preparation:- Do laminate the sample front/back eva with front back glass.According to IEC 61730-1 test standard sample, Length and width (100*25)mm of front/back glass.After sample prepared, properly fix the sample with clamp.\n\nShape text preserved from the DOCX: Sample.",
+    "text_sha256": "5ae56a7a5ce8a158c28caf935232a2913160a2f57d054fd2f9fcbbb125e8eacf",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_004_row_001_cell_00"
+      ],
+      "source": {
+        "table_id": "table_004",
+        "row_id": "table_004_row_001",
+        "cell_ids": [
+          "table_004_row_001_cell_00"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "shape_text_preservation": {
+          "added": [
+            "Shape text preserved from the DOCX: Sample."
+          ],
+          "semantic_image_step_mapping_verified": false
+        },
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [
+      {
+        "asset_id": "peel:asset:image5",
+        "image_id": "image5",
+        "relative_path": "assets/peel/image5.png",
+        "structural_anchor_verified": true,
+        "semantic_role_verified": false,
+        "association_type": "structural_anchor",
+        "original_ooxml": {
+          "object_id": "obj11",
+          "media_file": "image5.png",
+          "owner_cell": "t4.r1c1",
+          "tree_path": "tree[21].rows[1][1].content[0]",
+          "geometry": {
+            "object_id": "obj11",
+            "owner": "t4.r1c1",
+            "kind": "picture",
+            "media_file": "media/image5.png",
+            "x_offset_emu": 27306,
+            "x_reference": "column",
+            "y_offset_emu": 393700,
+            "y_reference": "paragraph",
+            "width_emu": 2933700,
+            "height_emu": 3057525
+          },
+          "geometry_source": "t3_ooxml/result.json",
+          "geometry_verified": true
+        }
+      },
+      {
+        "asset_id": "peel:asset:image11",
+        "image_id": "image11",
+        "relative_path": "assets/peel/image11.png",
+        "structural_anchor_verified": true,
+        "semantic_role_verified": false,
+        "association_type": "structural_anchor",
+        "original_ooxml": {
+          "object_id": "obj12",
+          "media_file": "image11.png",
+          "owner_cell": "t4.r1c1",
+          "tree_path": "tree[21].rows[1][1].content[0]",
+          "geometry": {
+            "object_id": "obj12",
+            "owner": "t4.r1c1",
+            "kind": "picture",
+            "media_file": "media/image11.png",
+            "x_offset_emu": 3008630,
+            "x_reference": "column",
+            "y_offset_emu": 384175,
+            "y_reference": "paragraph",
+            "width_emu": 1771650,
+            "height_emu": 3067050
+          },
+          "geometry_source": "t3_ooxml/result.json",
+          "geometry_verified": true
+        }
+      }
+    ],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_004\nRow: table_004_row_001\nColumn 0 (Work Instructinon( Steps )): Lap Shear Strength Test:- Sample preparation:- Do laminate the sample front/back eva with front back glass.According to IEC 61730-1 test standard sample, Length and width (100*25)mm of front/back glass.After sample prepared, properly fix the sample with clamp.\n\nShape text preserved from the DOCX: Sample.\n\nImage OCR text associated with this procedure:\nview\nCemented joint\n12,5 + 0,25\n4\n100 + 0,25\n100 _\n0,25\nSide view\nCemented joint\n12,5 + 0,25\nTop glass thickness\nBack glass thickness\n100 + 0,25\nTop",
+    "image_ocr_links": [
+      {
+        "image_id": "image5",
+        "image_file": "image5.png",
+        "ocr_text": "view\nCemented joint\n12,5 + 0,25\n4\n100 + 0,25\n100 _\n0,25\nSide view\nCemented joint\n12,5 + 0,25\nTop glass thickness\nBack glass thickness\n100 + 0,25\nTop",
+        "ocr_region_count": 14,
+        "ocr_status": "text_detected"
+      }
+    ],
+    "image_ocr_text": "view\nCemented joint\n12,5 + 0,25\n4\n100 + 0,25\n100 _\n0,25\nSide view\nCemented joint\n12,5 + 0,25\nTop glass thickness\nBack glass thickness\n100 + 0,25\nTop",
+    "chunk_id": "peel:docx_peel_relationship_aware_0010",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "7f586dbc-80b3-59ee-9d57-c0daa6ff9931",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0011",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0011",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_005\nRow: table_005_row_000\nColumn 0 (Work Instructinon( Steps )): Work Instructinon( Steps )\nColumn 1 (Pictures): Pictures\nColumn 2 (Check Points): Check Points",
+    "text_sha256": "950cc4baa79b1f2862a5a4ac5bddef7586e1652abc5c78fc460812562e113bb9",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_005_row_000_cell_00",
+        "table_005_row_000_cell_01",
+        "table_005_row_000_cell_02"
+      ],
+      "source": {
+        "table_id": "table_005",
+        "row_id": "table_005_row_000",
+        "cell_ids": [
+          "table_005_row_000_cell_00",
+          "table_005_row_000_cell_01",
+          "table_005_row_000_cell_02"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_005\nRow: table_005_row_000\nColumn 0 (Work Instructinon( Steps )): Work Instructinon( Steps )\nColumn 1 (Pictures): Pictures\nColumn 2 (Check Points): Check Points",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0011",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "39be6d39-aca5-5f9e-8e2b-02ffe49e44ac",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0012",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0012",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_005\nRow: table_005_row_001\nColumn 0 (Work Instructinon( Steps )): Flow machine start process as per peel test.Click on lap shear test.Click on manual operation and adjust the Z-axis, X-axis or Y-axis position of robot, according to the test sample area.\nColumn 2 (Check Points): Specification as per IEC standard:-",
+    "text_sha256": "ad5bd9d15f29188bd7e91721e403d1282a4e740a256bffcc45da76de57a305a1",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_005_row_001_cell_00",
+        "table_005_row_001_cell_02"
+      ],
+      "source": {
+        "table_id": "table_005",
+        "row_id": "table_005_row_001",
+        "cell_ids": [
+          "table_005_row_001_cell_00",
+          "table_005_row_001_cell_02"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [
+      {
+        "source_id": "obj_016",
+        "predicate": "anchored_in_cell",
+        "target_id": "table_005_row_001_cell_02",
+        "verified": true,
+        "basis": "OOXML ancestry"
+      },
+      {
+        "source_id": "obj_017",
+        "predicate": "anchored_in_cell",
+        "target_id": "table_005_row_001_cell_02",
+        "verified": true,
+        "basis": "OOXML ancestry"
+      }
+    ],
+    "image_assets": [
+      {
+        "asset_id": "peel:asset:image12",
+        "image_id": "image12",
+        "relative_path": "assets/peel/image12.png",
+        "structural_anchor_verified": true,
+        "semantic_role_verified": false,
+        "association_type": "structural_anchor",
+        "original_ooxml": {
+          "object_id": "obj14",
+          "media_file": "image12.png",
+          "owner_cell": "t5.r1c1",
+          "tree_path": "tree[23].rows[1][1].content[0]",
+          "geometry": {
+            "object_id": "obj14",
+            "owner": "t5.r1c1",
+            "kind": "picture",
+            "media_file": "media/image12.png",
+            "x_offset_emu": 279400,
+            "x_reference": "column",
+            "y_offset_emu": 152400,
+            "y_reference": "paragraph",
+            "width_emu": 3549832,
+            "height_emu": 3816546
+          },
+          "geometry_source": "t3_ooxml/result.json",
+          "geometry_verified": true
+        }
+      }
+    ],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_005\nRow: table_005_row_001\nColumn 0 (Work Instructinon( Steps )): Flow machine start process as per peel test.Click on lap shear test.Click on manual operation and adjust the Z-axis, X-axis or Y-axis position of robot, according to the test sample area.\nColumn 2 (Check Points): Specification as per IEC standard:-\n\nImage OCR text associated with this procedure:\nZAXSUP\nZ-AXIS DN\nPEELTEST\nAPNSHEARTEST\nLAP N SHEAR\nX-AXIS SET POSITION(mm)\n0.8\nAXIS SPEED\nACTUAL WEIGHT(N)\nGRAPH\nNEXT",
+    "image_ocr_links": [
+      {
+        "image_id": "image12",
+        "image_file": "image12.png",
+        "ocr_text": "ZAXSUP\nZ-AXIS DN\nPEELTEST\nAPNSHEARTEST\nLAP N SHEAR\nX-AXIS SET POSITION(mm)\n0.8\nAXIS SPEED\nACTUAL WEIGHT(N)\nGRAPH\nNEXT",
+        "ocr_region_count": 11,
+        "ocr_status": "text_detected"
+      }
+    ],
+    "image_ocr_text": "ZAXSUP\nZ-AXIS DN\nPEELTEST\nAPNSHEARTEST\nLAP N SHEAR\nX-AXIS SET POSITION(mm)\n0.8\nAXIS SPEED\nACTUAL WEIGHT(N)\nGRAPH\nNEXT",
+    "chunk_id": "peel:docx_peel_relationship_aware_0012",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "89e2d0c9-bb28-5d5f-a87c-930deb2d72be",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0013",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0013",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_006\nRow: table_006_row_000\nColumn 0 (Work Instructinon( Steps )): Work Instructinon( Steps )\nColumn 1 (Pictures): Pictures\nColumn 2 (Check Points): Check Points",
+    "text_sha256": "ae1ea1f1b2d21685da6e80c3b2e2ff22e1d6f2fc48b84bf5b6aa0231dd228edf",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_006_row_000_cell_00",
+        "table_006_row_000_cell_01",
+        "table_006_row_000_cell_02"
+      ],
+      "source": {
+        "table_id": "table_006",
+        "row_id": "table_006_row_000",
+        "cell_ids": [
+          "table_006_row_000_cell_00",
+          "table_006_row_000_cell_01",
+          "table_006_row_000_cell_02"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_006\nRow: table_006_row_000\nColumn 0 (Work Instructinon( Steps )): Work Instructinon( Steps )\nColumn 1 (Pictures): Pictures\nColumn 2 (Check Points): Check Points",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0013",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "92a632c7-3402-5a3a-8461-9ee104e8009e",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0014",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0014",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_006\nRow: table_006_row_001\nColumn 0 (Work Instructinon( Steps )): Set the tensile speed as per standard (0.8 mm/min). Move the grip of the tensile-testing machine until separation is complete. Record the force required to cause separation in ‘USB’.\nColumn 1 (Pictures): Pass Criteria:-The PV module design shall be judged to have successfully passed the lap shear strength test if the loss in arithmetic mean of the breaking force for the respective interface before and after weathering is less than 50 %.The lap shear strength, in MPa, is calculated by dividing the breaking force, in newton, by the shear area,in square millimetres.",
+    "text_sha256": "ae880eedd63bf349cebeb5415a20396be8f1827a6c3db437dda7849b0fc11b14",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_006_row_001_cell_00",
+        "table_006_row_001_cell_01"
+      ],
+      "source": {
+        "table_id": "table_006",
+        "row_id": "table_006_row_001",
+        "cell_ids": [
+          "table_006_row_001_cell_00",
+          "table_006_row_001_cell_01"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_006\nRow: table_006_row_001\nColumn 0 (Work Instructinon( Steps )): Set the tensile speed as per standard (0.8 mm/min). Move the grip of the tensile-testing machine until separation is complete. Record the force required to cause separation in ‘USB’.\nColumn 1 (Pictures): Pass Criteria:-The PV module design shall be judged to have successfully passed the lap shear strength test if the loss in arithmetic mean of the breaking force for the respective interface before and after weathering is less than 50 %.The lap shear strength, in MPa, is calculated by dividing the breaking force, in newton, by the shear area,in square millimetres.",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0014",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "ff481e5f-9885-5f4a-94da-fae28b5e62e7",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0015",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0015",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_007\nRow: table_007_row_000\nColumn 0 (Sr. No.): Sr. No.\nColumn 1 (Record Name): Record Name\nColumn 2 (Record Number): Record Number",
+    "text_sha256": "5cfedd5280ae36b6a4ad701c85bb71b2d2b2f8c84d9932784f96400bfa680a63",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_007_row_000_cell_00",
+        "table_007_row_000_cell_01",
+        "table_007_row_000_cell_02"
+      ],
+      "source": {
+        "table_id": "table_007",
+        "row_id": "table_007_row_000",
+        "cell_ids": [
+          "table_007_row_000_cell_00",
+          "table_007_row_000_cell_01",
+          "table_007_row_000_cell_02"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_007\nRow: table_007_row_000\nColumn 0 (Sr. No.): Sr. No.\nColumn 1 (Record Name): Record Name\nColumn 2 (Record Number): Record Number",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0015",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "970bcc44-a39f-513d-8b87-08b220b4a5ea",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0016",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0016",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_007\nRow: table_007_row_001\nColumn 0 (Sr. No.): 1.\nColumn 1 (Record Name): Standrads\nColumn 2 (Record Number): IEC 61730-2 : 2023.",
+    "text_sha256": "3b19d2f10bdf6018f488de04f666729951f4bdd5ca22bc07f4e619569253a2a9",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_007_row_001_cell_00",
+        "table_007_row_001_cell_01",
+        "table_007_row_001_cell_02"
+      ],
+      "source": {
+        "table_id": "table_007",
+        "row_id": "table_007_row_001",
+        "cell_ids": [
+          "table_007_row_001_cell_00",
+          "table_007_row_001_cell_01",
+          "table_007_row_001_cell_02"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_007\nRow: table_007_row_001\nColumn 0 (Sr. No.): 1.\nColumn 1 (Record Name): Standrads\nColumn 2 (Record Number): IEC 61730-2 : 2023.",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0016",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "59d57ebd-1f7a-53b0-bee4-fbf4074df7d0",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0017",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0017",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_007\nRow: table_007_row_002\nColumn 0 (Sr. No.): 2.\nColumn 1 (Record Name): Check Sheets\nColumn 2 (Record Number): Doc No: AVEL/B/IMS/R&D/FM/48",
+    "text_sha256": "2ddac3cb17a219f6778cfe18bd80423a9e34c79c43e815fcd91c608ddf88cc77",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_007_row_002_cell_00",
+        "table_007_row_002_cell_01",
+        "table_007_row_002_cell_02"
+      ],
+      "source": {
+        "table_id": "table_007",
+        "row_id": "table_007_row_002",
+        "cell_ids": [
+          "table_007_row_002_cell_00",
+          "table_007_row_002_cell_01",
+          "table_007_row_002_cell_02"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_007\nRow: table_007_row_002\nColumn 0 (Sr. No.): 2.\nColumn 1 (Record Name): Check Sheets\nColumn 2 (Record Number): Doc No: AVEL/B/IMS/R&D/FM/48",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0017",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "7955c600-8d82-573f-97c2-7dbc18cb1f65",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0018",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0018",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_000\nColumn 0 (Do & Don’ts): Do & Don’ts",
+    "text_sha256": "8dff47eecfbac4581f20798bf8f9b70a23a65bce597bc0ec1ee7780b49d0ed2a",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_008_row_000_cell_00"
+      ],
+      "source": {
+        "table_id": "table_008",
+        "row_id": "table_008_row_000",
+        "cell_ids": [
+          "table_008_row_000_cell_00"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_000\nColumn 0 (Do & Don’ts): Do & Don’ts",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0018",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "0fb70ca1-7c7f-5b8a-a2ce-7bcb0e4ed09a",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0019",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0019",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_001\nColumn 0 (Do & Don’ts): 1\nColumn 1 (unlabelled): Do ensure cleaning of Peel Test & Lap Shear Tester and avoid scratches on it",
+    "text_sha256": "64449c18aea40603bab42ae5e496b52367e165ecd502122672419a7674ab3047",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_008_row_001_cell_00",
+        "table_008_row_001_cell_01"
+      ],
+      "source": {
+        "table_id": "table_008",
+        "row_id": "table_008_row_001",
+        "cell_ids": [
+          "table_008_row_001_cell_00",
+          "table_008_row_001_cell_01"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_001\nColumn 0 (Do & Don’ts): 1\nColumn 1 (unlabelled): Do ensure cleaning of Peel Test & Lap Shear Tester and avoid scratches on it",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0019",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "e517d862-ff90-5bab-a69c-795745ba3047",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0020",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0020",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_002\nColumn 0 (Do & Don’ts): 2\nColumn 1 (unlabelled): Don’t come across electrical arrangement of Peel Test & Lap Shear Tester.",
+    "text_sha256": "b3d45026cc441d36ab8a3aed88d7c80af9cff5cde3e8343f59d851da30d04895",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_008_row_002_cell_00",
+        "table_008_row_002_cell_01"
+      ],
+      "source": {
+        "table_id": "table_008",
+        "row_id": "table_008_row_002",
+        "cell_ids": [
+          "table_008_row_002_cell_00",
+          "table_008_row_002_cell_01"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_002\nColumn 0 (Do & Don’ts): 2\nColumn 1 (unlabelled): Don’t come across electrical arrangement of Peel Test & Lap Shear Tester.",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0020",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "71c243ae-d801-5f7c-ad16-8a8d19316a59",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0021",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0021",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_003\nColumn 0 (Do & Don’ts): 3\nColumn 1 (unlabelled): Do ensure temperature as per specified inside of testing chamber",
+    "text_sha256": "3ca7e48bbeb32bddb2baa66ff654274cbbb2367a8124e1a273a5691b74ec46a5",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_008_row_003_cell_00",
+        "table_008_row_003_cell_01"
+      ],
+      "source": {
+        "table_id": "table_008",
+        "row_id": "table_008_row_003",
+        "cell_ids": [
+          "table_008_row_003_cell_00",
+          "table_008_row_003_cell_01"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_003\nColumn 0 (Do & Don’ts): 3\nColumn 1 (unlabelled): Do ensure temperature as per specified inside of testing chamber",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0021",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "7d3dec45-55f3-5cde-a096-47b1c682b8c3",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0022",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0022",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_004\nColumn 0 (Do & Don’ts): 4\nColumn 1 (unlabelled): Don’t change parameter only authorize person is allow for change parameter",
+    "text_sha256": "d97e4e6d6792629d414e371c5cb71d784fba415ed00a9e0de5ef9040a7faf76d",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_008_row_004_cell_00",
+        "table_008_row_004_cell_01"
+      ],
+      "source": {
+        "table_id": "table_008",
+        "row_id": "table_008_row_004",
+        "cell_ids": [
+          "table_008_row_004_cell_00",
+          "table_008_row_004_cell_01"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_004\nColumn 0 (Do & Don’ts): 4\nColumn 1 (unlabelled): Don’t change parameter only authorize person is allow for change parameter",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0022",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "2b4a19df-5e1d-539d-9e9f-92e61b572847",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0023",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0023",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_005\nColumn 0 (Do & Don’ts): 5\nColumn 1 (unlabelled): Do not Bypass the Safety Sensor.",
+    "text_sha256": "9569bed68225576a21df6a4eee6e99c0bb69bd46b97166a00c0b59b3cdb1b528",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_008_row_005_cell_00",
+        "table_008_row_005_cell_01"
+      ],
+      "source": {
+        "table_id": "table_008",
+        "row_id": "table_008_row_005",
+        "cell_ids": [
+          "table_008_row_005_cell_00",
+          "table_008_row_005_cell_01"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_005\nColumn 0 (Do & Don’ts): 5\nColumn 1 (unlabelled): Do not Bypass the Safety Sensor.",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0023",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "2e919207-8789-560d-8dbe-ae856d3bc61a",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0024",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0024",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_006\nColumn 0 (Do & Don’ts): 6\nColumn 1 (unlabelled): Do not run machine without calibration.",
+    "text_sha256": "25ba8bf55a55b523de6520802ec3d7948dc939966ed3b0277f0f8cde84d88e96",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_008_row_006_cell_00",
+        "table_008_row_006_cell_01"
+      ],
+      "source": {
+        "table_id": "table_008",
+        "row_id": "table_008_row_006",
+        "cell_ids": [
+          "table_008_row_006_cell_00",
+          "table_008_row_006_cell_01"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_006\nColumn 0 (Do & Don’ts): 6\nColumn 1 (unlabelled): Do not run machine without calibration.",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0024",
+    "embedding_model": "intfloat/e5-large-v2"
+  },
+  {
+    "point_id": "e2832cc8-e445-55d8-8c4c-ad1006fd0fe8",
+    "schema_version": "1.1",
+    "id": "peel:docx_peel_relationship_aware_0025",
+    "doc_key": "peel",
+    "source_chunk_id": "docx_peel_relationship_aware_0025",
+    "chunk_type": "relationship_aware",
+    "text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_007\nColumn 0 (Do & Don’ts): 7\nColumn 1 (unlabelled): Do wear safety shoes to avoide body earthing.",
+    "text_sha256": "86c3f21b0fff116ac26fa858dc100cd3994137a5476b5b693c43568b8e8faf56",
+    "source": {
+      "package_path": "chunks.json"
+    },
+    "metadata": {
+      "document_id": "peel_test_lap_shear_docx",
+      "document_type": "docx",
+      "strategy": "relationship_aware",
+      "chunk_type": "relationship_aware",
+      "correction_status": "corrected_known_peel_chunking_issues",
+      "source_refs": [
+        "table_008_row_007_cell_00",
+        "table_008_row_007_cell_01"
+      ],
+      "source": {
+        "table_id": "table_008",
+        "row_id": "table_008_row_007",
+        "cell_ids": [
+          "table_008_row_007_cell_00",
+          "table_008_row_007_cell_01"
+        ]
+      },
+      "metadata": {
+        "source_item_count": 1,
+        "source_types": [
+          "table_row"
+        ],
+        "relationship_policy": "source edges attached; unverified edges remain marked unverified",
+        "image_linking_policy": "Preserve structural OOXML anchors; do not infer semantic step mapping from nearby paragraphs. image10 and image1 remain floating/unverified; image2 header logo and image16 transparent placeholder are excluded from procedural retrieval links.",
+        "relationship_registry_ref": "relset_419a446c2e33",
+        "relationship_scope_warning": "Original metadata repeated this relationship list. Do not assume every relationship applies to this chunk.",
+        "source_relationship_count_removed": 27
+      },
+      "relationship_registry_ref": "relset_419a446c2e33"
+    },
+    "relationships": [],
+    "image_assets": [],
+    "warnings": [],
+    "retrieval_eligible": true,
+    "embedding_text": "Document: Peel Test & Lap Shear Strength Work Instruction\nTable: table_008\nRow: table_008_row_007\nColumn 0 (Do & Don’ts): 7\nColumn 1 (unlabelled): Do wear safety shoes to avoide body earthing.",
+    "image_ocr_links": [],
+    "image_ocr_text": "",
+    "chunk_id": "peel:docx_peel_relationship_aware_0025",
+    "embedding_model": "intfloat/e5-large-v2"
+  }
+]

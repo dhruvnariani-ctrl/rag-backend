@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Model weights and caches
+models/
+model/
+weights/
+checkpoints/
+.cache/
+huggingface_cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Qdrant backups and recovered data
+qdrant_recovery_backup/
+*.snapshot
+*.sqlite
+*.db
+*.jsonl
+
+# Data and uploaded documents
+input_docs/
+uploads/
+documents/
+*.pdf
+*.docx
+*.xlsx
+*.xls
+*.pptx
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build and test
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Local project data
+unused_files/
+conversation_memory.sqlite3
+*.sqlite3
+*.sqlite3-journal
+*.db
+
+# Local datasets and recovery
+qdrant_recovery_backup/
+
+
+# Local extracted document data
+peel_chunks.json

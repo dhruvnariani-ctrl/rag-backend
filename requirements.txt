@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+numpy
+sentence-transformers
+pydantic
+qdrant-client
+python-dotenv
+openai
+cohere
