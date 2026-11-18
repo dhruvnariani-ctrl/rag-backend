@@ -7,8 +7,14 @@ Image bytes are served separately by FastAPI.
 
 from __future__ import annotations
 
+import os
 from collections import defaultdict
 from typing import Any
+
+IMAGE_URL_BASE = os.getenv(
+    "IMAGE_URL_BASE",
+    "http://127.0.0.1:8000",
+).rstrip("/")
 
 from qdrant_client import QdrantClient
 
@@ -316,10 +322,7 @@ def resolve_images_for_chunks(
                 resolved[canonical_id] = {
                     "asset_id": canonical_id,
                     "image_id": image.get("asset_id"),
-                    "url": (
-                        f"http://127.0.0.1:8000/images/"
-                        f"{canonical_id}"
-                    ),
+                    "url": f"{IMAGE_URL_BASE}/images/{canonical_id}",
                     "document": document,
                     "ref_numbers": [],
                     "caption": image.get("asset_role"),
