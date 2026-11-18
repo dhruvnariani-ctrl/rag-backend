@@ -857,8 +857,12 @@ For list questions:
         }
 
     def close(self):
+        # Cohere ClientV2 may not expose close() in all SDK versions.
+        cohere_close = getattr(self.cohere_client, "close", None)
+        if callable(cohere_close):
+            cohere_close()
 
-        if self.cohere_client:
-            self.cohere_client.close()
-
-        self.qwen_client.close()
+        # Preserve existing Qwen client cleanup.
+        qwen_close = getattr(self.qwen_client, "close", None)
+        if callable(qwen_close):
+            qwen_close()

@@ -1,34 +1,20 @@
 
 from contextlib import asynccontextmanager
-from time import perf_counter
 import base64
 import logging
+import os
 
 from fastapi import FastAPI, HTTPException, Response
 from fastapi.middleware.cors import CORSMiddleware
 
 from qdrant_client import QdrantClient
-from qdrant_client.models import Filter, FieldCondition, MatchValue
 
 from config import (
-    EMBEDDING_MODEL,
-    LLM_MODEL,
-    QDRANT_COLLECTION,
     QDRANT_URL,
     QDRANT_API_KEY,
     IMAGES_COLLECTION,
     SCROLL_PAGE_SIZE,
 )
-
-from models import (
-    QueryRequest,
-    QueryResponse,
-    AskResponse,
-)
-
-from retriever import Retriever
-from generator import Generator
-from context_pipeline import ContextPipeline
 
 
 logger = logging.getLogger(__name__)
@@ -36,50 +22,23 @@ logger = logging.getLogger(__name__)
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    app.state.retriever = None
-    app.state.generator = None
-    app.state.context_pipeline = None
     app.state.image_client = None
+    app.state.orchestrator_v2 = None
 
-    retriever = None
-    generator = None
     image_client = None
 
     try:
-        retriever = Retriever()
-
-        # Read-only snapshot of existing Qdrant payloads.
-        all_records = retriever.load_context_records()
-
-        generator = Generator()
-
-        # Dedicated client for retrieving stored image payloads.
+        # Dedicated read client for stored image payloads.
         image_client = QdrantClient(
             url=QDRANT_URL,
             api_key=QDRANT_API_KEY,
             timeout=30,
         )
-
-        app.state.retriever = retriever
-        app.state.generator = generator
-        app.state.context_pipeline = ContextPipeline(all_records)
         app.state.image_client = image_client
-
-        print(
-            "Context pipeline initialized with",
-            len(all_records),
-            "records.",
-        )
 
         yield
 
     finally:
-        if retriever is not None:
-            retriever.close()
-
-        if generator is not None:
-            generator.close()
-
         if image_client is not None:
             image_client.close()
 
@@ -99,12 +58,16 @@ app = FastAPI(
 # CORS
 # --------------------------------------------------
 
+_default_frontend_origins = "http://localhost:5173,http://127.0.0.1:5173"
+FRONTEND_ORIGINS = [
+    origin.strip()
+    for origin in os.getenv("FRONTEND_ORIGINS", _default_frontend_origins).split(",")
+    if origin.strip()
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-    ],
+    allow_origins=FRONTEND_ORIGINS,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -115,9 +78,7 @@ app.add_middleware(
 # Existing Answer API router
 # --------------------------------------------------
 
-from answer_api import router as answer_router
 
-app.include_router(answer_router)
 
 # --------------------------------------------------
 # Existing Answer API router TESTING FOR NEW FEATURES
@@ -131,40 +92,16 @@ app.include_router(answer_v2_router)
 
 @app.get("/health")
 def health():
-    retriever = getattr(app.state, "retriever", None)
-    generator = getattr(app.state, "generator", None)
-    context_pipeline = getattr(
-        app.state,
-        "context_pipeline",
-        None,
-    )
-    image_client = getattr(
-        app.state,
-        "image_client",
-        None,
-    )
+    image_client = getattr(app.state, "image_client", None)
+    v2_engine = getattr(app.state, "orchestrator_v2", None)
 
     return {
         "status": "ok",
-        "embedding_model": EMBEDDING_MODEL,
-        "generation_model": LLM_MODEL,
-        "qdrant_collection": QDRANT_COLLECTION,
-        "retriever_loaded": retriever is not None,
-        "generator_loaded": generator is not None,
-        "context_pipeline_loaded": context_pipeline is not None,
+        "answer_api": "v2",
+        "v2_engine_loaded": v2_engine is not None,
         "image_client_loaded": image_client is not None,
-        "indexed_points": (
-            retriever.point_count
-            if retriever is not None
-            else 0
-        ),
+        "images_collection": IMAGES_COLLECTION,
     }
-
-
-# --------------------------------------------------
-# Image serving endpoint
-# --------------------------------------------------
-
 
 @app.get("/images/{asset_id}")
 def serve_image(asset_id: str):

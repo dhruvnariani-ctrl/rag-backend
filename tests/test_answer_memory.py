@@ -1,10 +1,7 @@
+
 from types import SimpleNamespace
 
-import pytest
-
-import answer_api
-import answer_v2_api
-from answer_api import AnswerRequest, _run_conversation_answer
+import conversation_answer
 from answer_v2_api import AnswerV2Request, _run_v2_answer
 
 
@@ -25,62 +22,54 @@ class BrokenReadMemory:
         raise RuntimeError("database unavailable")
 
 
-@pytest.mark.parametrize(
-    ("runner", "request_type"),
-    [
-        (_run_conversation_answer, AnswerRequest),
-        (_run_v2_answer, AnswerV2Request),
-    ],
-)
-def test_memory_read_failure_does_not_block_answer(
-    monkeypatch,
-    runner,
-    request_type,
-):
+def test_memory_read_failure_does_not_block_answer(monkeypatch):
     monkeypatch.setattr(
-        answer_api,
+        conversation_answer,
         "_get_memory",
         lambda app: BrokenReadMemory(),
     )
+
     engine = RecordingEngine()
-    request = request_type(
+    request = AnswerV2Request(
         question="What changed?",
         conversation_id="broken-memory",
     )
 
-    result = runner(request, engine, SimpleNamespace(state=SimpleNamespace()))
+    result = _run_v2_answer(
+        request, engine, SimpleNamespace(state=SimpleNamespace())
+    )
 
     assert result.answer == "answer to What changed?"
-    assert any("Conversation history could not be loaded" in c for c in result.caveats)
+    assert any(
+        "Conversation history could not be loaded" in c
+        for c in result.caveats
+    )
     assert engine.calls == [("What changed?", None, "")]
 
 
-@pytest.mark.parametrize(
-    ("runner", "request_type"),
-    [
-        (_run_conversation_answer, AnswerRequest),
-        (_run_v2_answer, AnswerV2Request),
-    ],
-)
-def test_memory_initialization_failure_is_visible_without_blocking_answer(
-    monkeypatch,
-    runner,
-    request_type,
-):
+def test_memory_initialization_failure_does_not_block_answer(monkeypatch):
     def fail_memory(_app):
         raise RuntimeError("database unavailable")
 
-    monkeypatch.setattr(answer_api, "_get_memory", fail_memory)
+    monkeypatch.setattr(
+        conversation_answer, "_get_memory", fail_memory
+    )
+
     engine = RecordingEngine()
-    request = request_type(
+    request = AnswerV2Request(
         question="What changed?",
         conversation_id="broken-memory-init",
     )
 
-    result = runner(request, engine, SimpleNamespace(state=SimpleNamespace()))
+    result = _run_v2_answer(
+        request, engine, SimpleNamespace(state=SimpleNamespace())
+    )
 
     assert result.answer == "answer to What changed?"
-    assert any("Conversation history could not be loaded" in c for c in result.caveats)
+    assert any(
+        "Conversation history could not be loaded" in c
+        for c in result.caveats
+    )
     assert engine.calls == [("What changed?", None, "")]
 
 
@@ -100,20 +89,27 @@ class InMemory:
         return False
 
 
-def test_memory_context_is_shared_when_conversation_switches_endpoints():
+def test_memory_context_persists_across_v2_turns():
     memory = InMemory()
     app = SimpleNamespace(
         state=SimpleNamespace(conversation_memory=memory),
     )
     engine = RecordingEngine()
 
-    _run_conversation_answer(
-        AnswerRequest(question="First turn", conversation_id="shared-chat"),
+    _run_v2_answer(
+        AnswerV2Request(
+            question="First turn",
+            conversation_id="v2-chat",
+        ),
         engine,
         app,
     )
+
     _run_v2_answer(
-        AnswerV2Request(question="And the next?", conversation_id="shared-chat"),
+        AnswerV2Request(
+            question="And the next?",
+            conversation_id="v2-chat",
+        ),
         engine,
         app,
     )

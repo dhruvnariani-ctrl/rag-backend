@@ -1,12 +1,11 @@
-"""Experimental /answer_v2 routes with OCR-aware retrieval and answering.
+"""V2 answer routes with OCR-aware retrieval and answering.
 
-Conversation memory is optional, as on /answer:
+Conversation memory is optional:
 - No conversation_id: a single question, no history.
 - conversation_id: load earlier turns, answer with them, then store the turn
   and compact old messages into a rolling summary.
 
-The memory store is the same one /answer uses (conversation_memory.sqlite3),
-so a chat that switches between /answer and /answer_v2 keeps its history.
+Conversation history is shared across requests to /answer_v2.
 """
 from __future__ import annotations
 
@@ -18,8 +17,8 @@ from typing import Any
 from fastapi import APIRouter, HTTPException, Request
 from pydantic import BaseModel, Field
 
-# Shared conversation-memory execution for both answer endpoints.
-from answer_api import _answer_with_memory
+# Shared conversation-memory execution for the V2 answer endpoint.
+from conversation_answer import _answer_with_memory
 
 logger = logging.getLogger("rag.answer_v2_api")
 router = APIRouter()
@@ -51,8 +50,9 @@ def _get_v2(app: Any):
         if engine is None:
             from orchestrator_v2 import build_from_config_v2
 
+            # V2 constructs and owns its Cohere text retriever.
             engine = build_from_config_v2(
-                getattr(app.state, "retriever", None)
+                image_client=getattr(app.state, "image_client", None)
             )
             app.state.orchestrator_v2 = engine
     return engine

@@ -20,7 +20,6 @@ from typing import Any
 
 import numpy as np
 from qdrant_client import QdrantClient, models
-from sentence_transformers import SentenceTransformer
 
 from config import (
     DOCUMENT_FILTER_MODE,
@@ -365,8 +364,8 @@ class Retriever:
             timeout=30,
         )
 
+        from sentence_transformers import SentenceTransformer
         self.model = SentenceTransformer(MODEL_NAME)
-
         dimension = self.model.get_sentence_embedding_dimension()
 
         if dimension != VECTOR_SIZE:
@@ -496,16 +495,18 @@ class Retriever:
         if not question or not question.strip():
             raise ValueError("Question cannot be empty.")
 
+        model_input = QUERY_PREFIX + question.strip()
         vector = self.model.encode(
-            QUERY_PREFIX + question.strip(),
+            model_input,
             convert_to_numpy=True,
             normalize_embeddings=True,
-        ).astype(np.float32)
+        )
+        vector = np.asarray(vector, dtype=np.float32)
 
-        if vector.shape[0] != VECTOR_SIZE:
+        if vector.shape != (VECTOR_SIZE,):
             raise ValueError(
-                f"Query vector has {vector.shape[0]} dimensions; "
-                f"expected {VECTOR_SIZE}"
+                f"Query vector has shape {vector.shape}; "
+                f"expected ({VECTOR_SIZE},)"
             )
 
         # Mandatory boundary check: malformed vectors must never reach Qdrant.
@@ -514,6 +515,30 @@ class Retriever:
         if not report.passed:
             raise ValueError(f"Query embedding rejected by guardrails: {report.reason}; {report.metrics}")
 
+        return vector
+
+    def embed_document(self, text: str) -> np.ndarray:
+        """Embed an already-prefixed document string; caller owns the prefix."""
+        if not isinstance(text, str) or not text.strip():
+            raise ValueError("Document embedding text cannot be empty.")
+        vector = self.model.encode(
+            text,
+            convert_to_numpy=True,
+            normalize_embeddings=True,
+        )
+        vector = np.asarray(vector, dtype=np.float32)
+        if vector.shape != (VECTOR_SIZE,):
+            raise ValueError(
+                f"Document vector has shape {vector.shape}; "
+                f"expected ({VECTOR_SIZE},)"
+            )
+        from guardrails import validate_embedding
+        report = validate_embedding(vector, VECTOR_SIZE)
+        if not report.passed:
+            raise ValueError(
+                f"Document embedding rejected by guardrails: "
+                f"{report.reason}; {report.metrics}"
+            )
         return vector
 
     # ------------------------------------------------------------

@@ -1791,8 +1791,11 @@ def _load_structures(
 
     # Refresh point count so scoped searches see newly ingested documents.
     try:
+        collection_name = getattr(
+            retriever, "collection_name", config.QDRANT_COLLECTION
+        )
         retriever.point_count = retriever.client.get_collection(
-            collection_name=config.QDRANT_COLLECTION
+            collection_name=collection_name
         ).points_count
     except Exception:
         pass

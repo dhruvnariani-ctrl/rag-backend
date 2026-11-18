@@ -82,3 +82,22 @@ qdrant_recovery_backup/
 
 # Local extracted document data
 peel_chunks.json
+
+!.env.model-service.example
+
+# Temporary deployment patch files
+_deployment_patch/
+deployment_source.zip
+rag_model_split_deployment.zip
+
+# Local-only migration scripts, diagnostics and backups
+local_only/
+*.bak
+
+# SQLite runtime files (keep alongside the database)
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Temporary Cohere migration patch artifacts
+v2_cohere_migration_patch.zip
+v2_cohere_patch/

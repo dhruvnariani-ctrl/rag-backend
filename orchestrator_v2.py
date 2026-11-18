@@ -221,8 +221,14 @@ class OCRSeedAugmentingRetriever:
         return getattr(self.base, name)
 
     def _embed_document(self, text: str):
+        model_input = self.document_prefix + text.strip()
+        embed_document = getattr(self.base, "embed_document", None)
+        if callable(embed_document):
+            return embed_document(model_input)
+
+        # Compatibility for lightweight test doubles/older Retriever adapters.
         vector = self.base.model.encode(
-            self.document_prefix + text.strip(),
+            model_input,
             convert_to_numpy=True,
             normalize_embeddings=True,
         )
@@ -2000,10 +2006,28 @@ class OrchestratorV2(Orchestrator):
             )
 
 
-def build_from_config_v2(retriever: Any = None, **ocr_options) -> OrchestratorV2:
-    """Construct isolated V2 engine; shared /answer objects are not changed."""
+def build_from_config_v2(
+    retriever: Any = None,
+    *,
+    image_client: Any = None,
+    **ocr_options,
+) -> OrchestratorV2:
+    """Construct an isolated Cohere-backed V2 engine.
+
+    If no retriever is injected, V2 creates its own Cohere retriever; it never
+    borrows or mutates the E5 retriever used by /answer.
+    """
     from context_assembler_v2 import ContextAssemblerV2
+    from cohere_retriever import CohereRetriever
+
+    if retriever is None:
+        retriever = CohereRetriever()
+        # Cohere's task type replaces E5's textual passage prefix.
+        ocr_options.setdefault("document_prefix", "")
+
     engine = build_from_config(retriever)
+    if image_client is not None:
+        engine.image_client = image_client
     # Upgrade this instance only; original orchestrator instance/class untouched.
     engine.__class__ = OrchestratorV2
     old = engine.assembler
