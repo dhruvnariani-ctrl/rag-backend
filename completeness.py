@@ -730,8 +730,18 @@ def _assess_retrieval(
             rerank_leader = first["document"]
             metrics["rerank_leading_document"] = rerank_leader
 
-            # Apply reranking only to a document present in expanded evidence.
-            if rerank_leader in by_document and len(ranked_docs) >= 2:
+            # The reranker leader must exist in expanded evidence.
+            if rerank_leader not in by_document:
+                metrics["rerank_selection_fallback"] = "leader_not_in_evidence"
+
+            # A single scored document provides no competition. Preserve
+            # the dense decision rather than treating it as missing evidence.
+            elif len(ranked_docs) < 2:
+                metrics["rerank_selection_fallback"] = (
+                    "single_document_no_competition"
+                )
+
+            else:
                 second = ranked_docs[1]
                 margin = scored["score_margin"]
 
@@ -780,9 +790,6 @@ def _assess_retrieval(
                     # Valid reranking, but competing documents remain unclear.
                     decision_leading = None
                     decision_dominance = 0.0
-            else:
-                metrics["rerank_selection_fallback"] = "leader_not_in_evidence"
-
     # ---- the question names no subject ----
 
     if getattr(analysis, "missing_subject", False):

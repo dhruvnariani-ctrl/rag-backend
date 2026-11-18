@@ -158,3 +158,30 @@ def test_dense_top1_metric_is_reported():
     result = _assess(report, ["peel", "wager"])
 
     assert result.metrics["dense_top1_document"] == "peel"
+
+def test_single_reranked_document_in_evidence_is_not_missing_evidence():
+    report = _report(["peel"], {"peel": 0.8})
+
+    result = _assess(report, ["peel"])
+
+    assert result.metrics["rerank_leading_document"] == "peel"
+    assert result.metrics["documents_in_evidence"] == ["peel"]
+    assert (
+        result.metrics["rerank_selection_fallback"]
+        == "single_document_no_competition"
+    )
+    assert result.metrics["leading_document"] == "peel"
+
+
+def test_reranked_leader_absent_from_expanded_evidence_is_reported():
+    report = _report(["peel"], {"wager": 0.8})
+
+    result = _assess(report, ["peel"])
+
+    assert result.metrics["rerank_leading_document"] == "wager"
+    assert result.metrics["documents_in_evidence"] == ["peel"]
+    assert (
+        result.metrics["rerank_selection_fallback"]
+        == "leader_not_in_evidence"
+    )
+    assert result.metrics["leading_document"] == "peel"

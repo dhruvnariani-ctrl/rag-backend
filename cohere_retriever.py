@@ -22,7 +22,7 @@ from config import (
     LOG_TIMINGS,
 )
 from relationship_expander import RelationshipExpander
-from reranker import Reranker
+from cohere_reranker import CohereReranker
 from retriever import Retriever
 
 logger = logging.getLogger("rag.cohere_retriever")
@@ -80,9 +80,9 @@ class CohereRetriever(Retriever):
         self.point_count = int(info.points_count or 0)
         self.expander = RelationshipExpander(self.client, self.collection_name)
 
-        self.reranker = Reranker()
-        if self.reranker.enabled:
-            self.reranker._load_model()
+        self.reranker = CohereReranker(
+            cohere_client=self.cohere_client,
+        )
 
         print(
             "Cohere V2 read-only retrieval ready: "
