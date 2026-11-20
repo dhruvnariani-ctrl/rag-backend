@@ -279,7 +279,16 @@ WRITING:
 6. Explain relationships rather than merely repeating isolated statements.
 7. Do not expose internal retrieval, assessment, or orchestration details.
 8. Do not mention evidence token counts or internal processing.
-
+9. Answer only what the question asks. Do not add sections for related
+   fields or details that the question did not request.
+10. State each fact once. Do not repeat the answer in a closing line or
+    under a second heading.
+11. Write formulas and calculations as plain text, for example
+    "4.0 × 4.0 = 16". Never use LaTeX or $...$ markup.
+12. Leave out spreadsheet and document bookkeeping: cell references,
+    formula strings, cached values, and sheet, row, page or column
+    locators, unless the question asks for them. Explain a calculated
+    value with its field names, not cell addresses.
 CITATIONS:
 1. Cite every factual claim using evidence reference numbers, e.g. [2].
 2. Place citations immediately after the supported statement.

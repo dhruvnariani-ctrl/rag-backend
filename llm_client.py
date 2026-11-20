@@ -76,6 +76,7 @@ class LLMClient:
             base_url=qwen_base_url,
             api_key=qwen_api_key,
             timeout=timeout,
+            max_retries=1,
         )
 
     @classmethod
@@ -125,35 +126,43 @@ class LLMClient:
             finish_reason=finish_reason,
         )
 
-    def _complete_qwen(
-        self, system: str, user: str
-    ) -> CompletionResult:
-        extra = {}
+    def _complete_qwen(self, system: str, user: str) -> CompletionResult:
+        import openai
 
-        if self.disable_thinking:
+        extra = {}
+        is_gemini = "googleapis.com" in str(self.qwen_client.base_url)
+
+        if self.disable_thinking and not is_gemini:
             extra["extra_body"] = {
-                "chat_template_kwargs": {
-                    "enable_thinking": False
-                }
+                "chat_template_kwargs": {"enable_thinking": False}
             }
 
-        response = self.qwen_client.chat.completions.create(
-            model=self.qwen_model,
-            messages=[
-                {"role": "system", "content": system},
-                {"role": "user", "content": user},
-            ],
-            max_tokens=self.max_tokens,
-            temperature=self.temperature,
-            **extra,
-        )
+        try:
+            response = self.qwen_client.chat.completions.create(
+                model=self.qwen_model,
+                messages=[
+                    {"role": "system", "content": system},
+                    {"role": "user", "content": user},
+                ],
+                max_tokens=self.max_tokens,
+                temperature=self.temperature,
+                **extra,
+            )
+        except openai.BadRequestError as e:
+            logger.error(
+                "LLM 400 | base_url=%s model=%s body=%s",
+                self.qwen_client.base_url,
+                self.qwen_model,
+                e.response.text,
+            )
+            raise
 
         choice = response.choices[0]
-
         return CompletionResult(
             text=clean_answer(choice.message.content),
             finish_reason=choice.finish_reason,
         )
+
 
     def complete(self, system: str, user: str) -> CompletionResult:
         errors = []

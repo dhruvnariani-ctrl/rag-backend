@@ -2060,26 +2060,6 @@ class OrchestratorV2(Orchestrator):
                 images, _v2_ocr_image_refs(answer_references),
             )
 
-            if recovery.more_note_enabled():
-                try:
-                    more = recovery.more_available(
-                        expansion, graph, analysis, assembled, valid
-                    )
-                except Exception:
-                    logger.exception("more_available failed")
-                    more = None
-                if more:
-                    text = recovery.append_more_note(
-                        text, more, original_question
-                    )
-                    if isinstance(verdict_dict, dict):
-                        verdict_dict["more_available"] = {
-                            **more,
-                            "follow_up": recovery.follow_up_question(
-                                original_question
-                            ),
-                        }
-
             return Answer(
                 status="answered",
                 answer=text,

@@ -1025,6 +1025,53 @@ class RelationshipGraph:
     # Expansion
     # --------------------------------------------------------
 
+    def _peer_group_found(
+        self,
+        usable: list[Any],
+        cfg: ExpansionSettings,
+    ) -> bool:
+        """Do several kept seeds belong to one small set of sibling records?"""
+
+        if os.getenv("PEER_COMPLETION", "false").strip().lower() not in (
+            "1", "true", "yes", "on",
+        ):
+            return False
+
+        try:
+            min_seeds = max(2, int(os.getenv("PEER_MIN_SEEDS", "2")))
+            max_group = int(os.getenv("PEER_MAX_GROUP", "30"))
+        except ValueError:
+            return False
+
+        found: dict[tuple[str, str, str], tuple[set[str], int]] = {}
+
+        for seed in usable[: cfg.seed_only_count]:
+            graph = self._docs.get(seed.document)
+
+            if graph is None:
+                continue
+
+            chain, _too_large = self._chain(graph, seed.chunk_id, False, cfg)
+
+            if not chain:
+                continue
+
+            ref = chain[0]
+
+            if len(ref.members) > max_group:
+                continue
+
+            key = (seed.document, ref.field, str(ref.value))
+            ids, _ = found.setdefault(key, (set(), len(ref.members)))
+            ids.add(seed.chunk_id)
+
+        # Complete a group only when it has members the seeds do not
+        # already cover; a group made only of its seeds has nothing to add.
+        return any(
+            len(ids) >= min_seeds and size > len(ids)
+            for ids, size in found.values()
+        )
+
     def expand(
         self,
         seeds: Iterable[dict[str, Any]],
@@ -1101,6 +1148,12 @@ class RelationshipGraph:
             result.warnings.append(
                 f"seeds_not_in_graph:{len(result.unknown_seed_ids)}"
             )
+
+        # ---------- peer completion (opt-in) ----------
+
+        if mode == "seeds" and self._peer_group_found(usable, cfg):
+            mode = "group"
+            result.mode = "group"
 
         # ---------- seeds only: no expansion ----------
 

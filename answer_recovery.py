@@ -1,5 +1,4 @@
-"""Answer recovery: never give up on clarify / insufficient without a recheck,
-and tell the user when a partial answer has more entries behind it.
+"""Answer recovery: never give up on clarify / insufficient without a recheck.
 
 Document-agnostic: nothing here names a document, a topic or a field value.
 It only reasons about the analysis flags, the expansion and the relationship
@@ -11,7 +10,6 @@ Environment switches (all optional)
 -----------------------------------
 ANSWER_RECOVERY=true          master switch for the recheck stages
 RECOVERY_LIST_MAX_GROUPS=3    most groups a rescued list may span
-MORE_NOTE=true                append "...and N more" when entries were left out
 """
 
 from __future__ import annotations
@@ -33,10 +31,6 @@ def _flag(name: str, default: str = "true") -> bool:
 
 def enabled() -> bool:
     return _flag("ANSWER_RECOVERY")
-
-
-def more_note_enabled() -> bool:
-    return _flag("MORE_NOTE")
 
 
 def max_list_groups() -> int:
@@ -176,102 +170,3 @@ def acceptable(result: Any) -> bool:
         and (getattr(result, "answer", None) or "").strip()
         and getattr(result, "citations", None)
     )
-
-
-# ------------------------------------------------------------
-# "...and N more"
-# ------------------------------------------------------------
-
-def _cited_chunks(assembled: Any, cited_numbers: list[int]) -> list[str]:
-    references = getattr(assembled, "references", None) or {}
-    result = []
-    for number in cited_numbers:
-        chunk_id = (references.get(number) or {}).get("chunk_id")
-        if chunk_id:
-            result.append(str(chunk_id))
-    return result
-
-
-def more_available(
-    expansion: Any,
-    graph: Any,
-    analysis: Any,
-    assembled: Any,
-    cited_numbers: list[int],
-) -> dict[str, Any] | None:
-    """How many entries of the cited group did the evidence leave out?
-
-    Two situations leave entries out:
-      * a group too large to include whole (flagged truncated);
-      * evidence made of loose seed pages (fact / general questions),
-        where the cited page sits in a group that has more members.
-    A complete group, or a "list all" that was not cut, has nothing missing.
-    """
-
-    if expansion is None or graph is None:
-        return None
-
-    docs = getattr(graph, "_docs", None) or {}
-    in_evidence = set(getattr(expansion, "chunk_ids", None) or [])
-    best: dict[str, Any] | None = None
-
-    def consider(document, field, value, total, shown):
-        nonlocal best
-        missing = total - shown
-        if total < 2 or missing < 1:
-            return
-        if best is None or missing > best["missing"]:
-            best = {
-                "missing": missing,
-                "total": total,
-                "shown": shown,
-                "document": document,
-                "field": field,
-                "value": value,
-            }
-
-    for group in getattr(expansion, "groups", None) or []:
-        if not getattr(group, "truncated", False):
-            continue
-        doc = docs.get(group.document)
-        members = (
-            doc.groups.get(group.field, {}).get(group.value, [])
-            if doc is not None
-            else []
-        )
-        consider(
-            group.document, group.field, group.value,
-            len(members), len(group.chunk_ids),
-        )
-
-    if not getattr(expansion, "groups", None):
-        settings = getattr(graph, "settings", None)
-        for chunk_id in _cited_chunks(assembled, cited_numbers):
-            document = expansion.chunk_documents.get(chunk_id)
-            doc = docs.get(document)
-            if doc is None or chunk_id not in doc.fields:
-                continue
-            try:
-                allowed, _ = graph._chain(doc, chunk_id, False, settings)
-            except Exception:
-                continue
-            if not allowed:
-                continue
-            ref = allowed[0]  # narrowest group around the cited page
-            shown = len([m for m in ref.members if m in in_evidence])
-            consider(document, ref.field, ref.value, len(ref.members), shown)
-
-    return best
-
-
-def follow_up_question(question: str) -> str:
-    return f"List all: {question.strip()}"
-
-
-def append_more_note(text: str, more: dict[str, Any], question: str) -> str:
-    n = int(more["missing"])
-    note = (
-        f"\n\n...and {n} more. "
-        f"Ask \u201c{follow_up_question(question)}\u201d to see the full list."
-    )
-    return text.rstrip() + note
