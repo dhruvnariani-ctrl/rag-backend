@@ -15,6 +15,7 @@ from typing import Any
 from image_ocr_candidate import load_ocr_candidates
 from ocr_relevance import SemanticOCRMatcher
 from query_analyzer import analyze_query
+import answer_recovery as recovery
 from completeness import (
     assess_retrieval,
     public_clarification,
@@ -802,7 +803,8 @@ _LISTING_LABEL = re.compile(r"^([A-Za-z][A-Za-z0-9 /&_-]{0,39}?):\s*(.*)$")
 def _listing_drop_keys():
     raw = os.getenv(
         "LISTING_DROP_KEYS",
-        "cell,row,page,sheet,column,col,line,table,id,locator,coordinate,position",
+        "cell,row,page,sheet,column,col,line,table,id,locator,coordinate,position,"
+        "slot,evidence",
     )
     return {k.strip().lower() for k in raw.split(",") if k.strip()}
 
@@ -833,8 +835,14 @@ def _listing_item_parts(lines, drop_keys):
 
             key, sep, _value = segment.partition(":")
 
-            if sep and key.strip().lower() in drop_keys:
-                continue
+            if sep:
+                words = re.split(r"[\s_]+", key.strip().lower())
+                if (
+                    key.strip().lower() in drop_keys
+                    or words[0] in drop_keys
+                    or words[-1] in drop_keys
+                ):
+                    continue
 
             parts.append(segment)
 
@@ -921,18 +929,16 @@ def _format_listing(groups, lines_of, number_of, drop_keys, title_groups):
 
         for chunk_id, parts in items:
             count += 1
-            text = parts[0]
-
-            if len(parts) > 1:
-                text = f"{text} ({', '.join(parts[1:])})"
-
             number = number_of.get(str(chunk_id))
             marker = f" [{number}]" if number is not None else ""
 
             if number is not None:
                 numbers.append(number)
 
-            lines_out.append(f"{count}. {text}{marker}")
+            lines_out.append(f"{count}. {parts[0]}{marker}")
+
+            for extra in parts[1:]:
+                lines_out.append(f"   - {extra}")
 
     return "\n".join(lines_out).strip(), sorted(set(numbers))
 
@@ -1114,6 +1120,35 @@ class OrchestratorV2(Orchestrator):
 
             return fallback(expansion, assembled)
 
+        def _rescue_answer(self, question, documents, analysis, verdict,
+                           timings):
+            """Recheck a clarify / insufficient result. None keeps it."""
+
+            for stage in recovery.stages_for(analysis, verdict.status):
+                started = perf_counter()
+                try:
+                    result = self.answer(
+                        question, documents, "", _rescue=stage
+                    )
+                except Exception:
+                    logger.exception("answer recheck %r failed", stage)
+                    continue
+                timings[f"recheck_{stage}"] = _lap(started)
+                logger.info(
+                    "Answer recheck | stage=%s | from=%s | result=%s",
+                    stage, verdict.status, getattr(result, "status", None),
+                )
+                if recovery.acceptable(result):
+                    if isinstance(result.verdict, dict):
+                        result.verdict["rescued_from"] = {
+                            "status": verdict.status,
+                            "reason": verdict.reason,
+                            "stage": stage,
+                        }
+                    return result
+
+            return None
+
         def _link_index(self, graph):
             cache = getattr(self, "_link_index_cache", None)
 
@@ -1128,6 +1163,7 @@ class OrchestratorV2(Orchestrator):
             question: str,
             documents: list[str] | None = None,
             conversation_context: str = "",
+            _rescue: str | None = None,
         ) -> Answer:
             """Answer a question, optionally using earlier turns of a chat.
 
@@ -1185,6 +1221,9 @@ class OrchestratorV2(Orchestrator):
                 query_timings,
             ) = self._analyze_and_retrieve(question, registry, documents)
             timings.update(query_timings)
+
+            if _rescue:
+                analysis = recovery.analysis_for(_rescue, analysis)
 
             route, route_images = _shadow_route(self, question, analysis, report)
             live = _router_live()
@@ -1606,9 +1645,33 @@ class OrchestratorV2(Orchestrator):
                     assembly_metrics,
                 )
 
+            if _rescue:
+                # A recheck never returns a deterministic dump: the LLM
+                # arranges the list, and its answer is still verified.
+                verdict.can_list_directly = False
+                if verdict.status in recovery.BLOCKED:
+                    forced = recovery.force_answerable(
+                        verdict, _rescue, expansion
+                    )
+                    if forced is None:
+                        return Answer(
+                            status="insufficient",
+                            reason=f"recheck:{_rescue} found nothing",
+                            verdict=verdict.to_dict(),
+                            timings=timings,
+                        )
+                    verdict = forced
+
             verdict_dict = verdict.to_dict()
 
             context_tokens = assembled.stats["tokens_final"]
+
+            if _rescue is None and verdict.status in recovery.BLOCKED:
+                rescued = self._rescue_answer(
+                    question, documents, analysis, verdict, timings
+                )
+                if rescued is not None:
+                    return rescued
 
             # ----------------------------------------------------
             # Error
@@ -1727,6 +1790,8 @@ class OrchestratorV2(Orchestrator):
             generation_incomplete = False
 
             answer_system = _answer_system(ocr_only, bool(ocr_reference_map))
+            if _rescue == "list":
+                answer_system += recovery.LIST_RULES
 
             for index, part in enumerate(parts, 1):
 
@@ -1777,6 +1842,10 @@ class OrchestratorV2(Orchestrator):
                     # each list item separately.
                     if line.strip():
                         cleaned_lines.append(line.rstrip())
+                    elif cleaned_lines and cleaned_lines[-1] != "":
+                        # One blank line stays: markdown needs it to start
+                        # a new paragraph or heading after a list item.
+                        cleaned_lines.append("")
                 return "\n".join(cleaned_lines).strip()
 
             useful = [
@@ -1990,6 +2059,26 @@ class OrchestratorV2(Orchestrator):
             images = _merge_images(
                 images, _v2_ocr_image_refs(answer_references),
             )
+
+            if recovery.more_note_enabled():
+                try:
+                    more = recovery.more_available(
+                        expansion, graph, analysis, assembled, valid
+                    )
+                except Exception:
+                    logger.exception("more_available failed")
+                    more = None
+                if more:
+                    text = recovery.append_more_note(
+                        text, more, original_question
+                    )
+                    if isinstance(verdict_dict, dict):
+                        verdict_dict["more_available"] = {
+                            **more,
+                            "follow_up": recovery.follow_up_question(
+                                original_question
+                            ),
+                        }
 
             return Answer(
                 status="answered",

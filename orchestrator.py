@@ -83,6 +83,13 @@ RULES:
 # document?") must never match, so there are no broad
 # "what/how/why is/are" patterns and no bare "this/that" pattern.
 _FOLLOWUP_PATTERNS = (
+    # A bare request for the rest of the previous answer.
+    re.compile(
+        r"^\s*(?:(?:list|show|give)(?:\s+me)?\s+(?:all|the\s+rest|"
+        r"everything|the\s+full\s+list)(?:\s+of\s+(?:them|it|those|these))?"
+        r"|the\s+rest|more|show\s+more|and\s+more)\s*[?.!]*$",
+        re.IGNORECASE,
+    ),
     # Starts by continuing a previous turn.
     re.compile(r"^\s*(?:and|also|then|so)\b", re.IGNORECASE),
     re.compile(r"^\s*(?:what|how)\s+about\b", re.IGNORECASE),
